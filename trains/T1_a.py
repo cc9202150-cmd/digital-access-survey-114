@@ -14,7 +14,7 @@ DUP_TEXT = {'age_group', 'edu_label', 'county', 'region', 'digital_level', 'work
 DROP = {'v2'} | DUP_TEXT
 
 PARAMS = dict(n_estimators=800, learning_rate=0.015, num_leaves=7, min_child_samples=40,
-              subsample=0.8, subsample_freq=1, scale_pos_weight=4.5, colsample_bytree=0.8, reg_lambda=1.0, verbose=-1, random_state=0)
+              subsample=0.8, subsample_freq=1, scale_pos_weight=4.5, colsample_bytree=0.5, reg_lambda=1.0, verbose=-1, random_state=0)
 USE_WEIGHT = False
 
 
