@@ -1,3 +1,7 @@
 data/
 __pycache__/
 _report1_cells.py
+search_smoke/
+search_runs/*.db
+search_runs/logs/
+*.tmp
