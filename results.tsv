@@ -5,3 +5,4 @@ time	variant	exp	status	primary	pr_auc|mae	roc_auc|rmse	f1|r2	cv_std	secs	desc
 2026-11-25T00:05:01	T2_b	1	KEEP	0.8838	0.8777	0.8838	0.8220	0.0060	3.2	baseline: logistic/ridge, one-hot + scaled
 2026-11-25T00:05:05	T3_a	1	KEEP	1.2851	1.2851	1.7097	0.3689	0.0224	2.8	baseline: logistic/ridge, one-hot + scaled
 2026-11-25T00:05:10	T3_b	1	KEEP	1.2561	1.2561	1.6593	0.4049	0.0220	3.1	baseline: logistic/ridge, one-hot + scaled
+2026-11-25T00:07:23	T1_a	2	KEEP	0.7746	0.7746	0.9654	0.7053	0.0389	2.7	LightGBM (400 trees, lr .03, 15 leaves), native categoricals
