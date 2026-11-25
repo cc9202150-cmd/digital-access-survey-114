@@ -1,0 +1,4 @@
+﻿group,drop_mean,drop_sd_folds,columns,share_of_positive
+人口與工作特徵,0.2713538800312981,0.014649426795755703,"age, age_imputed, age_group, v4, female, v38, edu_label, v39, work_status, v40, v41, v42, v43, v37, v44, v44_missing, v3_missing, v1, county, v2, v2_missing, region, digital_level, area1, area2, area3, area4, area5, area6, sample",0.9129242882463109
+跟上科技自評 v35,0.025593038851927187,0.0046167976377505335,"v35, v35_missing",0.08610345566188674
+生活滿意度 v34,0.0002889894225526923,0.0004940392323639646,"v34, v34_missing",0.0009722560918023329

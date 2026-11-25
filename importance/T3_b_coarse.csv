@@ -1,0 +1,7 @@
+﻿group,drop_mean,drop_sd_folds,columns,share_of_positive
+生活滿意度 v34,0.23456566608196022,0.02122018840367029,"v34, v34_missing",0.4538394986908055
+人口與工作特徵,0.16736076269109396,0.03562509283921875,"age, age_imputed, age_group, v4, female, v38, edu_label, v39, work_status, v40, v41, v42, v43, v37, v44, v44_missing, v3_missing, v1, county, v2, v2_missing, region, digital_level, area1, area2, area3, area4, area5, area6, sample",0.3238109221564307
+22 項網路活動（含總數）,0.0881970792100081,0.013031900729099072,"act_v9, act_v10, act_v11, act_v12, act_v13, act_v14, act_v15, act_v16, act_v17, act_v18, act_v19, act_v20, act_v21, act_v22, act_v23, act_v24, act_v25, act_v26, act_v27, act_v28, act_v29, act_v30, n_activities",0.17064440368982767
+政府服務、申辦原因、健康,0.02340881765079376,0.008718613332089904,"v31_1, gov_notice, gov_query, gov_apply, n_gov, v32_1, v33, reason_1, reason_2, reason_3, reason_6, reason_7, reason_8, reason_10",0.045291564810122774
+家中連網方式 v6,0.0018151248109883687,0.003450795444448717,"v6_1, conn_mobile, conn_fixed, conn_wifi, conn_hotspot, conn_free, home_no_internet",0.003511917784218116
+上網經驗與頻率,0.0014997317828237123,0.0014288865050212415,"internet_user, recent_user, v7, v8, net_freq",0.002901692868595518

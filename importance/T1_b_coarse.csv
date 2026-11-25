@@ -1,0 +1,5 @@
+﻿group,drop_mean,drop_sd_folds,columns,share_of_positive
+家中連網方式 v6,0.5079653770628628,0.02838452645529948,"v6_1, conn_mobile, conn_fixed, conn_wifi, conn_hotspot, conn_free, home_no_internet",0.6511913717300825
+人口與工作特徵,0.24903081340994637,0.022390475674994928,"age, age_imputed, age_group, v4, female, v38, edu_label, v39, work_status, v40, v41, v42, v43, v37, v44, v44_missing, v3_missing, v1, county, v2, v2_missing, region, digital_level, area1, area2, area3, area4, area5, area6, sample",0.3192475792841534
+跟上科技自評 v35,0.02244757041878267,0.005884034630909557,"v35, v35_missing",0.028776890774596456
+生活滿意度 v34,0.0006116868845397149,0.0008318915789352842,"v34, v34_missing",0.0007841582111676543
