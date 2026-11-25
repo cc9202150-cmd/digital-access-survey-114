@@ -34,3 +34,4 @@ time	variant	exp	status	primary	pr_auc|mae	roc_auc|rmse	f1|r2	cv_std	secs	desc
 2026-11-25T00:12:08	T1_b	10	DISCARD	0.9162	0.9162	0.9878	0.8175	0.0148	3.5	train with wei2 sample weight
 2026-11-25T08:02:26	T1_b	11	KEEP	0.9217	0.9217	0.9882	0.8208	0.0134	2.9	search winner hgb#437 (confirm gain +0.0032)
 2026-11-25T08:02:32	T2_b	2	KEEP	0.8885	0.8843	0.8885	0.8226	0.0071	4.3	search winner hgb#191 (confirm gain +0.0038)
+2026-11-25T08:05:21	T3_a	2	KEEP	1.2616	1.2616	1.7071	0.3710	0.0256	167.7	search winner cat#16 (confirm gain +0.0202)

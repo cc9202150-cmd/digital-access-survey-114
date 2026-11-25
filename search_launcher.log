@@ -6,3 +6,4 @@
 [11-25 07:54:58] launcher T3_a exited with 0
 [11-25 08:02:22] launcher T3_b exited with 0
 [11-25 08:02:26] promote T1_b exp 11: KEEP  pr_auc=0.9217  best_before=0.9181458974437691  (2.9s)
+[11-25 08:02:32] promote T2_b exp 2: KEEP  roc_auc=0.8885  best_before=0.883775304555396  (4.3s)
