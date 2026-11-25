@@ -36,3 +36,4 @@ time	variant	exp	status	primary	pr_auc|mae	roc_auc|rmse	f1|r2	cv_std	secs	desc
 2026-11-25T08:02:32	T2_b	2	KEEP	0.8885	0.8843	0.8885	0.8226	0.0071	4.3	search winner hgb#191 (confirm gain +0.0038)
 2026-11-25T08:05:21	T3_a	2	KEEP	1.2616	1.2616	1.7071	0.3710	0.0256	167.7	search winner cat#16 (confirm gain +0.0202)
 2026-11-25T08:07:46	T3_b	2	KEEP	1.2304	1.2304	1.6526	0.4098	0.0209	142.9	search winner cat#20 (confirm gain +0.0247)
+2026-11-25T18:02:33	T1_a	20	DISCARD	0.7872	0.7872	0.9670	0.6870	0.0342	3.6	search winner GA subset (7 groups) (confirm gain +0.0034)

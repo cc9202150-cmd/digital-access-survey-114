@@ -125,6 +125,10 @@ def worker(task, variant, deadline, runs):
             r = V.evaluate(subset_fn(V, ev_cfg, cols), SEA, stop_at=search_end + 30)
         except TimeoutError:
             raise optuna.TrialPruned()
+        except ValueError as e:     # e.g. only 居住地: the model's own preprocessing drops every column
+            log(key, f'subset {trial.user_attrs["groups"]} unusable ({e}); scored as worst')
+            cache[mask] = (worst, k)
+            return worst, k
         trial.set_user_attr('gap', r.get('gap'))
         cache[mask] = (r['mean'], k)
         return r['mean'], k

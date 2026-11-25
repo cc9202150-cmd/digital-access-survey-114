@@ -8,3 +8,4 @@ search_runs/logs/
 ga_smoke/
 ga_runs/*.db
 ga_runs/logs/
+ga_launcher.log
