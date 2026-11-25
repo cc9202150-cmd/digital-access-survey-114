@@ -5,3 +5,6 @@ search_smoke/
 search_runs/*.db
 search_runs/logs/
 *.tmp
+ga_smoke/
+ga_runs/*.db
+ga_runs/logs/
