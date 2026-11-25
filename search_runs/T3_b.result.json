@@ -1790,5 +1790,7 @@
         "gap": 0.09341819575031844
       }
     }
-  ]
+  ],
+  "promoted": true,
+  "run_py": "T3_b exp 2: KEEP  mae=1.2304  best_before=1.2560907536127253  (142.9s)"
 }
