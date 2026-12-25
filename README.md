@@ -32,7 +32,7 @@
 ```
 
 ```powershell
-git clone <本 repo 網址> autoresearch
+git clone https://github.com/cc9202150-cmd/digital-access-survey-114.git autoresearch
 python -m venv .venv
 .venv\Scripts\python -m pip install -r autoresearch\requirements.txt
 .venv\Scripts\python autoresearch\build_clean.py
