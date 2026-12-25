@@ -1,6 +1,5 @@
 data/
 __pycache__/
-_report1_cells.py
 search_smoke/
 search_runs/*.db
 search_runs/logs/
@@ -9,3 +8,8 @@ ga_smoke/
 ga_runs/*.db
 ga_runs/logs/
 ga_launcher.log
+figures/
+*.sav
+*.dta
+data114_*
+codebook_profile.csv
